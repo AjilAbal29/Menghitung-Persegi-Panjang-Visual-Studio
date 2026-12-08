@@ -1,0 +1,16 @@
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung_Persegi_Panjang.Form1.resources
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung Persegi Panjang.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung Persegi Panjang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung Persegi Panjang.AssemblyInfoInputs.cache
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung Persegi Panjang.AssemblyInfo.cs
+C:\Users\LOQ\source\repos\Menghitung Persegi Panjang\Menghitung Persegi Panjang\obj\Debug\net10.0-windows\Menghitung Persegi Panjang.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\bin\Debug\net10.0-windows\menghitung persegi panjang.exe
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\bin\Debug\net10.0-windows\menghitung persegi panjang.deps.json
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\bin\Debug\net10.0-windows\menghitung persegi panjang.runtimeconfig.json
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\bin\Debug\net10.0-windows\menghitung persegi panjang.dll
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\bin\Debug\net10.0-windows\menghitung persegi panjang.pdb
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\obj\Debug\net10.0-windows\menghitung persegi panjang.dll
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\obj\Debug\net10.0-windows\refint\menghitung persegi panjang.dll
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\obj\Debug\net10.0-windows\menghitung persegi panjang.pdb
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\obj\Debug\net10.0-windows\menghitung persegi panjang.genruntimeconfig.cache
+C:\Users\LOQ\source\repos\menghitung persegi panjang\menghitung persegi panjang\obj\Debug\net10.0-windows\ref\menghitung persegi panjang.dll
